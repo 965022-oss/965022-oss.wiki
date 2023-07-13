@@ -7,3 +7,4 @@ https://chat.g4f.ai/chat
 https:GitHub.com/xtekky/chatgpt-clone
 https://www.gnupg.org/download - -version
 https://www.airbnb.com
+docker.pkg.github.com
