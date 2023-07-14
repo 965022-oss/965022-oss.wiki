@@ -9,3 +9,6 @@ https://www.gnupg.org/download - -version
 https://www.airbnb.com
 docker.pkg.github.com
 mvn install
+https:hacktoberfest.com/
+docs.vivid.lol/functionality
+www.vivid.lol
