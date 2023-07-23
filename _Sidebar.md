@@ -12,3 +12,7 @@ mvn install
 https:hacktoberfest.com/
 docs.vivid.lol/functionality
 www.vivid.lol
+https://www.contributor-covenant.org/
+translations
+https://www.contibutor-covenant.org/version
+2/0/code_of_conduct.html
