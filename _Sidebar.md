@@ -1,3 +1,4 @@
+## 
 https://storage.googleleap
 https://svelte.dev
 serve = "Python -m http.server 8000"
@@ -15,4 +16,6 @@ www.vivid.lol
 https://www.contributor-covenant.org/
 translations
 https://www.contibutor-covenant.org/version
+https://huggingface.co/Stability-AI/stable-diffusion-xl-refiner-1.0/ base model
+https://huggingface.co/Stability-AI/stable-diffusion-xl-refiner-1.0/ refiner model
 2/0/code_of_conduct.html
