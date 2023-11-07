@@ -20,3 +20,4 @@ https://huggingface.co/Stability-AI/stable-diffusion-xl-refiner-1.0/ base model
 https://huggingface.co/Stability-AI/stable-diffusion-xl-refiner-1.0/ refiner model
 2/0/code_of_conduct.html
 https://go.microsoft.com/fwlink/?linkid=830387 
+https://go.microsoft.com/fwlink/2LinkId=733558
